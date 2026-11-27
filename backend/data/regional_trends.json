@@ -1,0 +1,72 @@
+{
+  "Punjab": [
+    {"crop": "Wheat", "percentage": 82},
+    {"crop": "Rice", "percentage": 74},
+    {"crop": "Mustard", "percentage": 56},
+    {"crop": "Gram", "percentage": 41},
+    {"crop": "Cotton", "percentage": 29}
+  ],
+  "Rajasthan": [
+    {"crop": "Pearl Millet", "percentage": 79},
+    {"crop": "Wheat", "percentage": 63},
+    {"crop": "Mustard", "percentage": 58},
+    {"crop": "Gram", "percentage": 37},
+    {"crop": "Cotton", "percentage": 24}
+  ],
+  "Maharashtra": [
+    {"crop": "Rice", "percentage": 76},
+    {"crop": "Cotton", "percentage": 71},
+    {"crop": "Soybean", "percentage": 68},
+    {"crop": "Gram", "percentage": 49},
+    {"crop": "Wheat", "percentage": 35}
+  ],
+  "West Bengal": [
+    {"crop": "Rice", "percentage": 84},
+    {"crop": "Jute", "percentage": 72},
+    {"crop": "Potato", "percentage": 67},
+    {"crop": "Mustard", "percentage": 46},
+    {"crop": "Sugarcane", "percentage": 33}
+  ],
+  "Andhra Pradesh": [
+    {"crop": "Cotton", "percentage": 81},
+    {"crop": "Rice", "percentage": 69},
+    {"crop": "Groundnut", "percentage": 61},
+    {"crop": "Maize", "percentage": 52},
+    {"crop": "Chillies", "percentage": 39}
+  ],
+  "Telangana": [
+    {"crop": "Rice", "percentage": 83},
+    {"crop": "Cotton", "percentage": 70},
+    {"crop": "Maize", "percentage": 62},
+    {"crop": "Arhar", "percentage": 48},
+    {"crop": "Soybean", "percentage": 36}
+  ],
+  "Tamil Nadu": [
+    {"crop": "Chickpea", "percentage": 77},
+    {"crop": "Rice", "percentage": 68},
+    {"crop": "Cotton", "percentage": 60},
+    {"crop": "Groundnut", "percentage": 54},
+    {"crop": "Maize", "percentage": 41}
+  ],
+  "Haryana": [
+    {"crop": "Wheat", "percentage": 84},
+    {"crop": "Rice", "percentage": 67},
+    {"crop": "Mustard", "percentage": 59},
+    {"crop": "Gram", "percentage": 43},
+    {"crop": "Bajra", "percentage": 31}
+  ],
+  "Karnataka": [
+    {"crop": "Moong Bean", "percentage": 80},
+    {"crop": "Rice", "percentage": 66},
+    {"crop": "Cotton", "percentage": 58},
+    {"crop": "Groundnut", "percentage": 50},
+    {"crop": "Maize", "percentage": 38}
+  ],
+  "Gujarat": [
+    {"crop": "Rice", "percentage": 75},
+    {"crop": "Cotton", "percentage": 72},
+    {"crop": "Groundnut", "percentage": 65},
+    {"crop": "Wheat", "percentage": 54},
+    {"crop": "Bajra", "percentage": 40}
+  ]
+}

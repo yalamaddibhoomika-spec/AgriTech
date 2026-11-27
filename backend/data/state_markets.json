@@ -1,0 +1,82 @@
+{
+  "Punjab": {
+    "Wheat": [
+      {"market": "Khanna Grain Market", "district": "Khanna", "price": 2520},
+      {"market": "Ludhiana APMC", "district": "Ludhiana", "price": 2505},
+      {"market": "Jagraon Market Yard", "district": "Jagraon", "price": 2488},
+      {"market": "Samrala Produce Market", "district": "Samrala", "price": 2465}
+    ]
+  },
+  "Rajasthan": {
+    "Pearl Millet": [
+      {"market": "Jaipur Grain Market", "district": "Jaipur", "price": 2330},
+      {"market": "Alwar Mandi", "district": "Alwar", "price": 2315},
+      {"market": "Bikaner APMC", "district": "Bikaner", "price": 2295},
+      {"market": "Sikar Market Yard", "district": "Sikar", "price": 2280}
+    ]
+  },
+  "Maharashtra": {
+    "Rice": [
+      {"market": "Pune Grain Market", "district": "Pune", "price": 2865},
+      {"market": "Kolhapur Mandi", "district": "Kolhapur", "price": 2835},
+      {"market": "Nagpur APMC", "district": "Nagpur", "price": 2795},
+      {"market": "Satara Market Yard", "district": "Satara", "price": 2775}
+    ]
+  },
+  "West Bengal": {
+    "Rice": [
+      {"market": "Murshidabad Paddy Market", "district": "Murshidabad", "price": 2945},
+      {"market": "Hooghly Grain Market", "district": "Hooghly", "price": 2910},
+      {"market": "Nadia APMC", "district": "Nadia", "price": 2880},
+      {"market": "Burdwan Market Yard", "district": "Burdwan", "price": 2865}
+    ]
+  },
+  "Andhra Pradesh": {
+    "Cotton": [
+      {"market": "Guntur Cotton Market", "district": "Guntur", "price": 7265},
+      {"market": "Kurnool APMC", "district": "Kurnool", "price": 7210},
+      {"market": "Anantapur Yard", "district": "Anantapur", "price": 7160},
+      {"market": "Prakasam Market Yard", "district": "Prakasam", "price": 7125}
+    ]
+  },
+  "Telangana": {
+    "Rice": [
+      {"market": "Warangal Paddy Market", "district": "Warangal", "price": 2885},
+      {"market": "Nizamabad Grain Market", "district": "Nizamabad", "price": 2855},
+      {"market": "Karimnagar APMC", "district": "Karimnagar", "price": 2825},
+      {"market": "Khammam Market Yard", "district": "Khammam", "price": 2795}
+    ]
+  },
+  "Tamil Nadu": {
+    "Chickpea": [
+      {"market": "Coimbatore Pulses Market", "district": "Coimbatore", "price": 5665},
+      {"market": "Salem Dal Mandi", "district": "Salem", "price": 5610},
+      {"market": "Madurai APMC", "district": "Madurai", "price": 5575},
+      {"market": "Erode Market Yard", "district": "Erode", "price": 5545}
+    ]
+  },
+  "Haryana": {
+    "Wheat": [
+      {"market": "Karnal Grain Market", "district": "Karnal", "price": 2525},
+      {"market": "Kurukshetra APMC", "district": "Kurukshetra", "price": 2495},
+      {"market": "Ambala Market Yard", "district": "Ambala", "price": 2475},
+      {"market": "Panipat Produce Market", "district": "Panipat", "price": 2450}
+    ]
+  },
+  "Karnataka": {
+    "Moong Bean": [
+      {"market": "Mysuru Pulses Market", "district": "Mysuru", "price": 6745},
+      {"market": "Hubballi APMC", "district": "Hubballi", "price": 6710},
+      {"market": "Ballari Yard", "district": "Ballari", "price": 6690},
+      {"market": "Davanagere Market Yard", "district": "Davanagere", "price": 6660}
+    ]
+  },
+  "Gujarat": {
+    "Rice": [
+      {"market": "Surat Rice Market", "district": "Surat", "price": 2795},
+      {"market": "Navsari Grain Market", "district": "Navsari", "price": 2765},
+      {"market": "Anand APMC", "district": "Anand", "price": 2735},
+      {"market": "Vadodara Market Yard", "district": "Vadodara", "price": 2710}
+    ]
+  }
+}

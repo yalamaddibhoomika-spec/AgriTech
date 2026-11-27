@@ -1,0 +1,112 @@
+{
+  "Punjab": {
+    "Wheat": {
+      "district": "Ludhiana",
+      "yield_per_acre": 22,
+      "price_per_quintal": 2450,
+      "input_cost": 18000,
+      "expected_profit_per_acre": 35900,
+      "margin": 39,
+      "risk": "Low"
+    }
+  },
+  "Rajasthan": {
+    "Pearl Millet": {
+      "district": "Jaipur",
+      "yield_per_acre": 10,
+      "price_per_quintal": 2300,
+      "input_cost": 12000,
+      "expected_profit_per_acre": 11000,
+      "margin": 28,
+      "risk": "Medium"
+    }
+  },
+  "Maharashtra": {
+    "Rice": {
+      "district": "Pune",
+      "yield_per_acre": 18,
+      "price_per_quintal": 2800,
+      "input_cost": 22000,
+      "expected_profit_per_acre": 28400,
+      "margin": 32,
+      "risk": "Medium"
+    }
+  },
+  "West Bengal": {
+    "Rice": {
+      "district": "Murshidabad",
+      "yield_per_acre": 24,
+      "price_per_quintal": 2900,
+      "input_cost": 21000,
+      "expected_profit_per_acre": 48600,
+      "margin": 44,
+      "risk": "Low"
+    }
+  },
+  "Andhra Pradesh": {
+    "Cotton": {
+      "district": "Guntur",
+      "yield_per_acre": 11,
+      "price_per_quintal": 7200,
+      "input_cost": 32000,
+      "expected_profit_per_acre": 47200,
+      "margin": 40,
+      "risk": "Medium"
+    }
+  },
+  "Telangana": {
+    "Rice": {
+      "district": "Warangal",
+      "yield_per_acre": 20,
+      "price_per_quintal": 2850,
+      "input_cost": 23000,
+      "expected_profit_per_acre": 34000,
+      "margin": 36,
+      "risk": "Medium"
+    }
+  },
+  "Tamil Nadu": {
+    "Chickpea": {
+      "district": "Coimbatore",
+      "yield_per_acre": 8,
+      "price_per_quintal": 5600,
+      "input_cost": 17000,
+      "expected_profit_per_acre": 27800,
+      "margin": 35,
+      "risk": "Low"
+    }
+  },
+  "Haryana": {
+    "Wheat": {
+      "district": "Karnal",
+      "yield_per_acre": 23,
+      "price_per_quintal": 2500,
+      "input_cost": 18500,
+      "expected_profit_per_acre": 39000,
+      "margin": 41,
+      "risk": "Low"
+    }
+  },
+  "Karnataka": {
+    "Moong Bean": {
+      "district": "Mysuru",
+      "yield_per_acre": 7,
+      "price_per_quintal": 6700,
+      "input_cost": 14000,
+      "expected_profit_per_acre": 22900,
+      "margin": 34,
+      "risk": "Low"
+    }
+  },
+  "Gujarat": {
+    "Rice": {
+      "district": "Surat",
+      "yield_per_acre": 19,
+      "price_per_quintal": 2750,
+      "input_cost": 22500,
+      "expected_profit_per_acre": 29750,
+      "margin": 31,
+      "risk": "Medium"
+    }
+  }
+}

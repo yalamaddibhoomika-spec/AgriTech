@@ -1,0 +1,149 @@
+{
+  "crop_information": [
+    {
+      "crop": "Rice",
+      "fertilizer": "NPK ratio 150:50:50 kg/ha. Apply 40% N at sowing/transplanting, 30% at tillering (20-25 days), and 30% before panicle initiation. Add Vermicompost @ 2.5 t/ha or FYM @ 10 t/ha.",
+      "irrigation": "Requires 1000-1500 mm water. Maintain 2-5 cm standing water during tillering and flowering. Drip/alternate wetting and drying saves 30-40% water.",
+      "diseases": "Blast (neck rot, leaf lesions: spray Tricyclazole), Bacterial Leaf Blight (yellowing from tip: spray Copper Oxychloride + Streptocycline), Sheath Blight (lesions near water line: spray Hexaconazole). Yellow leaves often indicate Nitrogen deficiency or waterlogging.",
+      "rotation": "Rotate Rice with legumes like Chickpea, Moong Bean, or Lentil in Rabi to restore soil nitrogen.",
+      "intercropping": "Intercrop with Azolla or Fish farming in deepwater rice.",
+      "soil": "Clay loam or alluvial soil with pH 5.5-7.0 and high water retention."
+    },
+    {
+      "crop": "Wheat",
+      "fertilizer": "NPK ratio 120:60:40 kg/ha. Top dress 50% Nitrogen at Crown Root Initiation (21 days) and 50% before jointing. Add FYM @ 10 t/ha + Azotobacter biofertilizer.",
+      "irrigation": "4-6 irrigations required at critical stages: Crown Root Initiation (21 DAT), Tillering (40-45 DAT), Jointing (60-65 DAT), Flowering (80-85 DAT), and Milk stage (100-105 DAT).",
+      "diseases": "Yellow Rust / Stripe Rust (yellow powdery stripes on leaves: spray Propiconazole 25 EC), Karnal Bunt (black powdery grains: use certified seed treated with Carboxin), Loose Smut. Yellowing leaves: inspect root moisture and nitrogen level.",
+      "rotation": "Rotate Wheat with Cotton, Soybean, or Maize in Kharif.",
+      "intercropping": "Intercrop Wheat with Mustard (9:1 ratio) or Chickpea.",
+      "soil": "Well-drained fertile loamy soil with pH 6.0-7.5."
+    },
+    {
+      "crop": "Maize",
+      "fertilizer": "NPK ratio 120:60:40 kg/ha. Apply Zinc Sulphate @ 25 kg/ha. Add Vermicompost @ 5 t/ha.",
+      "irrigation": "500-800 mm water requirement. Critical watering stages are Tasseling and Silking. Avoid waterlogging.",
+      "diseases": "Turcicum Leaf Blight (oval grey lesions: spray Mancozeb), Downy Mildew, Fall Armyworm pest (damage to whorls: apply Emamectin Benzoate).",
+      "rotation": "Rotate Maize with Mustard, Potato, or Chickpea in Rabi.",
+      "intercropping": "Intercrop Maize with Cowpea, Soybean, or Black Gram.",
+      "soil": "Deep, fertile, well-drained loamy soil with pH 6.5-7.5."
+    },
+    {
+      "crop": "Cotton",
+      "fertilizer": "NPK ratio 120:60:60 kg/ha. FYM @ 12.5 t/ha. Apply Nitrogen in 3 splits during vegetative, squaring, and boll formation stages.",
+      "irrigation": "700-1200 mm water. Critical stages: Flowering and Boll Development. Drip irrigation with fertigation increases lint yield.",
+      "diseases": "Bacterial Blight (angular leaf spots: spray Streptocycline), Leaf Curl Virus (transmitted by whitefly: control whitefly with Imidacloprid), Pink Bollworm pest.",
+      "rotation": "Rotate Cotton with Wheat, Groundnut, or Chickpea.",
+      "intercropping": "Intercrop Cotton with Groundnut, Cowpea, or Soybean.",
+      "soil": "Deep Black cotton soil (Vertisols) with good water holding capacity and pH 7.0-8.5."
+    },
+    {
+      "crop": "Sugarcane",
+      "fertilizer": "NPK ratio 275:62:112 kg/ha. Apply Pressmud @ 15 t/ha or FYM @ 25 t/ha. Split Nitrogen into 4 applications.",
+      "irrigation": "1500-2500 mm water. Frequent light irrigation every 10-12 days in summer. Drip fertigation saves 45% water.",
+      "diseases": "Red Rot (red discoloration of internal tissues: plant resistant varieties like Co 0238, soak setts in Carbendazim), Smut, Shoot Borer pest.",
+      "rotation": "Rotate Sugarcane with Rice, Pulse crops, or Green Manure (Dhaincha).",
+      "intercropping": "Intercrop Sugarcane with Potato, Mustard, Onion, or Garlic in early growth.",
+      "soil": "Deep, well-drained loamy to heavy clay soil rich in organic matter."
+    },
+    {
+      "crop": "Chickpea",
+      "fertilizer": "NPK ratio 20:50:20 kg/ha. Inoculate seed with Rhizobium culture + PS B. Apply FYM @ 5 t/ha + Gypsum @ 200 kg/ha.",
+      "irrigation": "250-400 mm water (low water requirement). 1-2 irrigations at pre-flowering and pod formation stages. Highly drought resistant.",
+      "diseases": "Fusarium Wilt (drooping and yellowing of plants: seed treatment with Trichoderma viride or Carbendazim), Ascochyta Blight, Pod Borer (Helicoverpa: spray NPV or Indoxacarb).",
+      "rotation": "Rotate Chickpea with Rice, Sorghum, or Pearl Millet.",
+      "intercropping": "Intercrop Chickpea with Wheat, Barley, or Mustard.",
+      "soil": "Well-drained light to medium black soil or loamy soil."
+    },
+    {
+      "crop": "Groundnut",
+      "fertilizer": "NPK ratio 25:50:75 kg/ha. Apply Gypsum @ 400 kg/ha at 40-45 DAS for peg development and pod filling.",
+      "irrigation": "500-700 mm water. Critical stages: Flowering, Pegging, and Pod development. Sprinkler irrigation is ideal.",
+      "diseases": "Tikka Leaf Spot (circular brown leaf spots: spray Mancozeb or Chlorothalonil), Collar Rot, Stem Rot.",
+      "rotation": "Rotate Groundnut with Sorghum, Maize, or Wheat.",
+      "intercropping": "Intercrop Groundnut with Pigeonpea or Sunflower.",
+      "soil": "Well-drained sandy loam or light soil with pH 6.0-7.5."
+    },
+    {
+      "crop": "Mustard",
+      "fertilizer": "NPK ratio 80:40:40 kg/ha + Sulphur @ 40 kg/ha for higher oil yield. Add FYM @ 10 t/ha + Azotobacter.",
+      "irrigation": "240-400 mm water (low water requirement). 2 irrigations: Rosette stage (25-30 DAS) and Siliqua formation (50-60 DAS). Drought tolerant.",
+      "diseases": "White Rust (white pustules on leaves/stems: spray Metalaxyl), Alternaria Blight (concentric rings on leaves), Aphids pest (spray Dimethoate 30 EC).",
+      "rotation": "Rotate Mustard with Pearl Millet, Maize, or Cotton.",
+      "intercropping": "Intercrop Mustard with Wheat (1:9) or Chickpea.",
+      "soil": "Light to medium loamy soil with pH 6.5-7.5."
+    },
+    {
+      "crop": "Tomato",
+      "fertilizer": "NPK ratio 150:100:100 kg/ha. Apply Vermicompost @ 5 t/ha. Apply Calcium Nitrate @ 20 kg/ha to prevent blossom end rot.",
+      "irrigation": "600-800 mm water. Frequent light irrigation via Drip with Mulching. Avoid overhead watering to reduce fungal diseases.",
+      "diseases": "Early Blight (target spot on leaves: spray Mancozeb), Early/Late Blight (water-soaked dark spots: Copper Oxychloride), Tomato Leaf Curl Virus (whitefly control), Yellowing leaves: inspect nitrogen, magnesium deficiency or root knot nematode.",
+      "rotation": "Rotate Tomato with Marigold, Corn, or Legumes to break nematode cycle.",
+      "intercropping": "Intercrop Tomato with Marigold (repels nematodes) or Basil.",
+      "soil": "Well-drained sandy loam rich in organic content with pH 6.0-7.0."
+    },
+    {
+      "crop": "Potato",
+      "fertilizer": "NPK ratio 180:100:150 kg/ha. FYM @ 25 t/ha + Zinc Sulphate @ 25 kg/ha.",
+      "irrigation": "500-700 mm water. Critical stage: Tuber initiation and tuber expansion. Maintain consistent moist soil, avoid dry-wet stress.",
+      "diseases": "Late Blight (blackening of leaves with white fungal growth underneath: spray Ridomil Gold / Cymoxanil), Early Blight, Potato Virus Y.",
+      "rotation": "Rotate Potato with Maize, Rice, or Legumes.",
+      "intercropping": "Intercrop Potato with Sugarcane or Mustard.",
+      "soil": "Loose, well-aerated sandy loam soil rich in organic matter."
+    },
+    {
+      "crop": "Onion",
+      "fertilizer": "NPK ratio 100:50:50 kg/ha + Sulphur @ 30 kg/ha (improves pungency and bulb quality). FYM @ 20 t/ha.",
+      "irrigation": "350-550 mm water. Irrigation every 7-10 days. Stop watering 15 days before harvest to allow proper curing.",
+      "diseases": "Purple Blotch (purple spots on leaves: spray Mancozeb), Downy Mildew, Thrips pest (causes silver patches on leaves: spray Fipronil).",
+      "rotation": "Rotate Onion with Paddy, Maize, or Pulses.",
+      "intercropping": "Intercrop Onion with Sugarcane or Chili.",
+      "soil": "Deep friable loamy soil with pH 6.0-7.5."
+    },
+    {
+      "crop": "Soybean",
+      "fertilizer": "NPK ratio 20:80:40 kg/ha. Seed treatment with Bradyrhizobium japonicum + PSB culture. Add FYM @ 5 t/ha.",
+      "irrigation": "450-650 mm water. Critical stages: Flowering and Pod filling. Sensitive to waterlogging.",
+      "diseases": "Yellow Mosaic Virus (transmitted by whitefly: rogue infected plants, spray Imidacloprid), Rust, Girdle Beetle pest.",
+      "rotation": "Rotate Soybean with Wheat, Mustard, or Barley in Rabi.",
+      "intercropping": "Intercrop Soybean with Maize, Cotton, or Sorghum.",
+      "soil": "Well-drained fertile clay loam soil with pH 6.5-7.5."
+    },
+    {
+      "crop": "Pearl Millet",
+      "fertilizer": "NPK ratio 80:40:40 kg/ha. Apply FYM @ 10 t/ha. Top dress 50% Nitrogen at 30 DAS.",
+      "irrigation": "250-350 mm water (extremely low water requirement, highly drought resistant). 1-2 supplemental irrigations at flowering if rain fails.",
+      "diseases": "Downy Mildew / Green Ear disease (leaves turn yellow/whitish: seed treatment with Metalaxyl @ 6g/kg), Ergot (pinkish ooze from earheads).",
+      "rotation": "Rotate Pearl Millet with Mustard, Chickpea, or Cluster Bean.",
+      "intercropping": "Intercrop Pearl Millet with Cowpea, Green Gram, or Sesame.",
+      "soil": "Light sandy or shallow drought-prone soil."
+    }
+  ],
+  "farming_practices": [
+    {
+      "topic": "Soil Health & Nutrient Management",
+      "content": "Test soil every 2-3 years. Maintain soil pH between 6.0 and 7.5. Incorporate Farm Yard Manure (FYM), Vermicompost, or Green Manure (Dhaincha/Sunn hemp). Apply bio-fertilizers like Azotobacter for non-legumes and Rhizobium for legumes to fix atmospheric nitrogen."
+    },
+    {
+      "topic": "Integrated Pest & Disease Management (IPM)",
+      "content": "Use certified disease-resistant seed varieties. Practice seed treatment with Trichoderma viride or Carbendazim. Install yellow sticky traps (10/acre) for whiteflies/aphids and pheromone traps for bollworms/armyworms. Apply Neem Oil 10,000 ppm @ 3 ml/L for early sucking pests."
+    },
+    {
+      "topic": "Irrigation Efficiency & Water Saving",
+      "content": "Use Drip Irrigation for row crops (saves 40-50% water and enables fertigation) and Sprinkler Irrigation for closely sown crops (wheat, mustard, pulses). Mulch topsoil with crop residue or plastic film to retain soil moisture and prevent weed growth."
+    },
+    {
+      "topic": "Crop Rotation & Soil Fertility",
+      "content": "Alternate heavy nutrient demanding cereal crops (Rice, Wheat, Maize) with leguminous crops (Chickpea, Moong Bean, Groundnut, Soybean) to fix nitrogen naturally, break soil-borne disease cycles, and improve soil organic carbon."
+    },
+    {
+      "topic": "Low Rainfall & Drought Management",
+      "content": "In low rainfall / arid areas, grow drought-tolerant crops such as Pearl Millet (Bajra), Sorghum (Jowar), Finger Millet (Ragi), Chickpea, Mustard, Groundnut, and Sesame. Practice rainwater harvesting, farm ponds, and protective irrigation."
+    }
+  ],
+  "market_insights": [
+    {
+      "topic": "Market Mandi Price & Economics",
+      "content": "Track daily mandi price trends on AGMARKNET before selling. Benchmark prices per quintal: Rice ₹3,200, Wheat ₹2,800, Cotton ₹6,800, Chickpea ₹5,400, Mustard ₹5,100, Soybean ₹4,300, Maize ₹2,200, Groundnut ₹6,200. Stagger sales in 2-3 batches rather than selling entire produce at harvest peak to maximize profits."
+    }
+  ]
+}

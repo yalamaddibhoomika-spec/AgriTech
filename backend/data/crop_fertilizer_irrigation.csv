@@ -1,0 +1,20 @@
+Crop Name,Chemical Fertilizer (NPK kg/ha),Organic Fertilizer,Irrigation Method
+Barley,100:50:50,FYM @ 10 t/ha + Azotobacter,Sprinkler / Surface
+Bitter Gourd,80:60:60,Vermicompost @ 3 t/ha,Drip / Furrow
+Chickpea,20:50:20,Rhizobium + 5t FYM,Sprinkler / Rainfed
+Cotton,120:60:60,FYM @ 12.5 t/ha,Drip / Rainfed
+Cucumber,100:60:80,FYM @ 20 t/ha,Drip Irrigation
+Groundnut,25:50:75,Gypsum @ 400 kg/ha,Sprinkler
+Jute,60:30:30,FYM @ 10 t/ha,Rainfed / Surface
+Linseed,60:30:30,FYM @ 5 t/ha,Rainfed
+Maize,120:60:40,Vermicompost @ 5 t/ha,Drip / Furrow
+Moong Bean,20:50:20,Rhizobium + 12.5t FYM,Sprinkler
+Mustard,80:40:40,FYM @ 10 t/ha,Sprinkler
+Pearl Millet,80:40:40,FYM @ 10 t/ha,Sprinkler / Surface
+Rice,150:50:50,Vermicompost @ 2.5 t/ha,Drip Irrigation
+Soybean,20:80:40,Rhizobium + 5t FYM,Sprinkler
+Sugarcane,275:62:112,Pressmud @ 15 t/ha,Drip (Fertigation)
+Sunflower,60:90:60,FYM @ 12.5 t/ha,Drip / Sprinkler
+Vegetable Pea,20:60:40,Rhizobium + FYM @ 10 t/ha,Sprinkler
+Watermelon,100:50:75,FYM @ 20 t/ha,Drip with Mulching
+Wheat,120:60:40,FYM @ 10 t/ha + Azotobacter,Sprinkler / Surface
